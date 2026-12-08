@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f3eb" />
+  <meta name="description" content="A wedding invitation. Join us to celebrate love, family, and forever." />
+  <title>Our Wedding Invitation</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-royal">
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Back to top"><span class="brand-mark">✿</span><span id="brand-names">Our Wedding</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#celebrations">Celebrations</a>
+      <a href="#venue">Venue</a>
+      <a href="#families">Families</a>
+    </nav>
+    <a class="header-cta" href="#venue">Join the celebration <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A celebration of love <span class="eyebrow-line"></span></div>
+        <p class="welcome" id="welcome-line">Together with our families, we invite you to celebrate the beginning of our forever.</p>
+        <h1><span id="bride-name">Bride Name</span><span class="ampersand">&amp;</span><span id="groom-name">Groom Name</span></h1>
+        <p class="hero-note" id="short-note">Two hearts, one beautiful beginning.</p>
+        <div class="hero-date"><span class="date-flower">✿</span><span id="hero-date">14 February 2027</span><span class="date-flower">✿</span></div>
+        <a class="primary-button" href="#celebrations">Explore the invitation <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Decorative wedding illustration">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-center">
+          <span class="art-top">THE BEGINNING OF</span>
+          <span class="art-infinity">∞</span>
+          <span class="art-bottom">OUR FOREVER</span>
+        </div>
+        <span class="petal petal-one">✿</span><span class="petal petal-two">✽</span>
+        <span class="petal petal-three">✿</span><span class="petal petal-four">✽</span>
+        <span class="art-caption">made with love <span>♡</span></span>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 — 04</span></div>
+    </section>
+
+    <section class="countdown-section section-pad">
+      <div class="section-kicker">SAVE THE DATE</div>
+      <h2>Our forever starts <em>soon</em>.</h2>
+      <p class="section-intro" id="countdown-date-label">We cannot wait to celebrate with you.</p>
+      <div class="countdown" aria-label="Countdown to the wedding">
+        <div class="countdown-unit"><strong id="days">--</strong><span>Days</span></div>
+        <div class="countdown-separator">:</div>
+        <div class="countdown-unit"><strong id="hours">--</strong><span>Hours</span></div>
+        <div class="countdown-separator">:</div>
+        <div class="countdown-unit"><strong id="minutes">--</strong><span>Minutes</span></div>
+        <div class="countdown-separator">:</div>
+        <div class="countdown-unit"><strong id="seconds">--</strong><span>Seconds</span></div>
+      </div>
+      <div class="countdown-footer"><span>✦</span> A day to remember, a love to last forever <span>✦</span></div>
+    </section>
+
+    <section class="celebrations section-pad" id="celebrations">
+      <div class="section-heading">
+        <div class="section-kicker">THE WEDDING FESTIVITIES</div>
+        <h2>Every moment, a <em>memory</em>.</h2>
+        <p class="section-intro">From the first celebration to the forever after, we would love to have you by our side.</p>
+      </div>
+      <div class="event-list" id="event-list"></div>
+    </section>
+
+    <section class="venue-section section-pad" id="venue">
+      <div class="venue-decoration" aria-hidden="true">✿</div>
+      <div class="section-kicker">COME CELEBRATE WITH US</div>
+      <h2>Find your way to <em>our day</em>.</h2>
+      <p class="venue-name" id="venue-name">The Wedding Venue</p>
+      <p class="venue-address" id="venue-address">Add the complete venue address, City, Maharashtra, India</p>
+      <div class="map-card">
+        <div class="map-art" aria-hidden="true">
+          <svg viewBox="0 0 560 230" role="img" aria-label="Decorative map illustration">
+            <path class="map-road road-a" d="M-20 170 C70 120 80 45 170 55 S275 160 355 126 455 30 590 70" />
+            <path class="map-road road-b" d="M30 -20 C85 65 155 90 180 165 S260 250 320 200 430 105 580 180" />
+            <path class="map-road road-c" d="M-10 25 C80 95 110 180 200 180 S350 80 425 120 510 210 580 215" />
+            <path class="map-river" d="M-10 205 C95 165 120 105 210 118 S330 212 405 175 495 75 580 95" />
+            <circle cx="280" cy="112" r="31" class="map-pin-halo" /><circle cx="280" cy="112" r="19" class="map-pin" />
+            <text x="280" y="119" text-anchor="middle" class="map-pin-icon">♥</text>
+          </svg>
+          <span class="map-label">THE PLACE TO BE</span>
+        </div>
+        <div class="map-card-bottom"><span><strong id="map-venue-name">The Wedding Venue</strong><small id="map-venue-address">Your celebration destination</small></span><a class="map-button" id="directions-link" href="#" target="_blank" rel="noopener">Get directions <span>↗</span></a></div>
+      </div>
+      <div class="venue-note">We are saving a seat and a smile just for you.</div>
+    </section>
+
+    <section class="families-section section-pad" id="families">
+      <div class="section-kicker">WITH THE BLESSINGS OF</div>
+      <h2>Two families, one <em>celebration</em>.</h2>
+      <div class="family-grid">
+        <div class="family-card"><div class="family-icon">✿</div><div class="family-label">THE BRIDE'S FAMILY</div><div class="family-names" id="bride-family"></div></div>
+        <div class="family-card"><div class="family-icon">✿</div><div class="family-label">THE GROOM'S FAMILY</div><div class="family-names" id="groom-family"></div></div>
+      </div>
+      <p class="family-blessing">Your presence will make our special day even more meaningful.</p>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-flower">✿</div>
+      <p class="section-kicker">WITH LOVE &amp; JOY</p>
+      <h2 id="closing-names">Bride Name <em>&amp;</em> Groom Name</h2>
+      <p class="closing-date" id="closing-date">14 February 2027</p>
+      <p class="closing-hashtag" id="hashtag">#OurForeverBegins</p>
+      <div class="closing-actions">
+        <button class="outline-button" id="calendar-button" type="button">Add to calendar <span>＋</span></button>
+        <button class="outline-button" id="share-button" type="button">Share invitation <span>↗</span></button>
+      </div>
+      <a class="rsvp-link" id="rsvp-link" href="#" hidden>RSVP on WhatsApp ↗</a>
+      <footer>MADE WITH <span>♥</span> FOR A BEAUTIFUL BEGINNING</footer>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
